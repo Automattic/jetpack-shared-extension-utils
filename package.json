@@ -31,7 +31,7 @@
 		"@automattic/color-studio": "4.1.0",
 		"@automattic/jetpack-analytics": "^1.0.18",
 		"@automattic/jetpack-components": "^8.0.2",
-		"@automattic/jetpack-connection": "^2.21.2",
+		"@automattic/jetpack-connection": "^2.21.3-alpha",
 		"@automattic/jetpack-script-data": "^0.7.0",
 		"@automattic/jetpack-shared-stores": "^0.2.27",
 		"@types/jest": "30.0.0",
