@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.21-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update dependencies.
+
 ## [2.1.20] - 2026-12-16
 ### Changed
 - Update package dependencies. [#55217]
@@ -1192,6 +1199,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Core: prepare utility for release
 
+[2.1.21-alpha]: https://github.com/Automattic/jetpack-shared-extension-utils/compare/2.1.20...2.1.21-alpha
 [2.1.20]: https://github.com/Automattic/jetpack-shared-extension-utils/compare/2.1.19...2.1.20
 [2.1.19]: https://github.com/Automattic/jetpack-shared-extension-utils/compare/2.1.18...2.1.19
 [2.1.18]: https://github.com/Automattic/jetpack-shared-extension-utils/compare/2.1.17...2.1.18
