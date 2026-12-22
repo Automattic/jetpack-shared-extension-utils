@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-shared-extension-utils",
-	"version": "2.1.23",
+	"version": "2.1.24-alpha",
 	"description": "Utility functions used by the block editor extensions",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/shared-extension-utils/#readme",
 	"bugs": {
@@ -29,11 +29,11 @@
 	},
 	"dependencies": {
 		"@automattic/color-studio": "4.1.0",
-		"@automattic/jetpack-analytics": "^1.0.18",
-		"@automattic/jetpack-components": "^10.0.3",
-		"@automattic/jetpack-connection": "^2.24.0",
-		"@automattic/jetpack-script-data": "^0.7.1",
-		"@automattic/jetpack-shared-stores": "^0.2.31",
+		"@automattic/jetpack-analytics": "^1.0.19-alpha",
+		"@automattic/jetpack-components": "^10.0.4-alpha",
+		"@automattic/jetpack-connection": "^2.24.1-alpha",
+		"@automattic/jetpack-script-data": "^0.7.2-alpha",
+		"@automattic/jetpack-shared-stores": "^0.2.32-alpha",
 		"@types/jest": "30.0.0",
 		"@wordpress/api-fetch": "8.2.0",
 		"@wordpress/base-styles": "15.1.0",
@@ -51,7 +51,7 @@
 		"@wordpress/url": "5.2.0",
 		"clsx": "2.1.1",
 		"debug": "4.4.3",
-		"social-logos": "^3.4.5"
+		"social-logos": "^3.4.6-alpha"
 	},
 	"devDependencies": {
 		"@automattic/jetpack-webpack-config": "workspace:*",
